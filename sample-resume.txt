@@ -1,0 +1,69 @@
+Sample Resume for Testing
+
+John Doe
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+Location: New York, NY
+LinkedIn: linkedin.com/in/johndoe
+GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Full Stack Developer with 5+ years of expertise in building scalable web applications using modern technologies. Passionate about creating efficient, user-friendly solutions and staying current with industry trends.
+
+TECHNICAL SKILLS
+• Programming Languages: JavaScript, TypeScript, Python, Java
+• Frontend: React, Vue.js, HTML5, CSS3, SASS, Bootstrap
+• Backend: Node.js, Express.js, Django, Spring Boot
+• Databases: MongoDB, PostgreSQL, MySQL, Redis
+• Cloud & DevOps: AWS, Docker, Kubernetes, CI/CD
+• Tools: Git, webpack, Jest, Postman
+
+PROFESSIONAL EXPERIENCE
+
+Senior Full Stack Developer | Tech Solutions Inc. | 2021 - Present
+• Led development of e-commerce platform serving 100K+ users
+• Implemented microservices architecture reducing response time by 40%
+• Mentored junior developers and conducted code reviews
+• Technologies: React, Node.js, MongoDB, AWS
+
+Full Stack Developer | Digital Innovations | 2019 - 2021
+• Developed and maintained 5+ client websites and web applications
+• Collaborated with designers to implement responsive UI/UX designs
+• Integrated third-party APIs and payment gateways
+• Technologies: Vue.js, Express.js, PostgreSQL
+
+Junior Developer | StartupXYZ | 2018 - 2019
+• Built RESTful APIs and database schemas
+• Participated in agile development process
+• Fixed bugs and implemented new features
+• Technologies: JavaScript, MySQL, HTML/CSS
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Technology | 2014 - 2018
+GPA: 3.7/4.0
+
+PROJECTS
+
+E-Commerce Dashboard | 2023
+• Built comprehensive admin dashboard for online store management
+• Features: inventory tracking, sales analytics, user management
+• Technologies: React, TypeScript, Node.js, MongoDB
+• GitHub: github.com/johndoe/ecommerce-dashboard
+
+Task Management App | 2022
+• Developed collaborative project management tool
+• Real-time updates using WebSocket connections
+• Technologies: Vue.js, Socket.io, Express.js, PostgreSQL
+• URL: taskmanager-demo.com
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect (2022)
+• MongoDB Certified Developer (2021)
+• Google Analytics Certified (2020)
+
+LANGUAGES
+• English (Native)
+• Spanish (Conversational)
+• French (Basic)

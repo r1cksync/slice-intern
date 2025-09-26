@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Software Engineer Resume</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        .contact-info {
+            margin: 10px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section h2 {
+            color: #2c3e50;
+            border-bottom: 1px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .job, .education-item, .project {
+            margin-bottom: 20px;
+        }
+        .job-title, .degree {
+            font-weight: bold;
+            color: #2980b9;
+        }
+        .company, .school {
+            font-style: italic;
+            color: #7f8c8d;
+        }
+        .date {
+            float: right;
+            color: #95a5a6;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background-color: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>John Doe</h1>
+        <div class="contact-info">
+            <strong>Email:</strong> john.doe@email.com | 
+            <strong>Phone:</strong> +1 (555) 123-4567 | 
+            <strong>Location:</strong> San Francisco, CA
+        </div>
+        <div class="contact-info">
+            <strong>LinkedIn:</strong> linkedin.com/in/johndoe | 
+            <strong>GitHub:</strong> github.com/johndoe
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Summary</h2>
+        <p>
+            Experienced Full-Stack Software Engineer with 5+ years of expertise in developing scalable web applications using modern JavaScript frameworks and cloud technologies. Proven track record in leading cross-functional teams and delivering high-quality software solutions that improve user experience and business outcomes.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <span class="skill">JavaScript</span>
+            <span class="skill">TypeScript</span>
+            <span class="skill">React</span>
+            <span class="skill">Node.js</span>
+            <span class="skill">Express.js</span>
+            <span class="skill">MongoDB</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">AWS</span>
+            <span class="skill">Docker</span>
+            <span class="skill">Kubernetes</span>
+            <span class="skill">Git</span>
+            <span class="skill">Python</span>
+            <span class="skill">Redis</span>
+            <span class="skill">GraphQL</span>
+            <span class="skill">Jest</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Professional Experience</h2>
+        
+        <div class="job clearfix">
+            <div class="job-title">Senior Software Engineer</div>
+            <div class="date">Jan 2022 - Present</div>
+            <div class="company">TechCorp Solutions, San Francisco, CA</div>
+            <ul>
+                <li>Led development of a microservices architecture serving 100K+ daily active users</li>
+                <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                <li>Mentored 3 junior developers and conducted code reviews</li>
+                <li>Technologies used: React, Node.js, AWS Lambda, MongoDB, Docker</li>
+            </ul>
+        </div>
+
+        <div class="job clearfix">
+            <div class="job-title">Software Engineer</div>
+            <div class="date">Jun 2020 - Dec 2021</div>
+            <div class="company">InnovateTech Inc., San Francisco, CA</div>
+            <ul>
+                <li>Developed RESTful APIs and GraphQL endpoints for e-commerce platform</li>
+                <li>Optimized database queries improving application performance by 40%</li>
+                <li>Collaborated with UX/UI team to implement responsive web design</li>
+                <li>Technologies used: Express.js, PostgreSQL, Redis, React, TypeScript</li>
+            </ul>
+        </div>
+
+        <div class="job clearfix">
+            <div class="job-title">Junior Software Developer</div>
+            <div class="date">Aug 2019 - May 2020</div>
+            <div class="company">StartupXYZ, Palo Alto, CA</div>
+            <ul>
+                <li>Built user authentication and authorization systems</li>
+                <li>Implemented real-time chat functionality using WebSocket</li>
+                <li>Wrote comprehensive unit and integration tests</li>
+                <li>Technologies used: Node.js, MongoDB, Socket.io, Jest</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        
+        <div class="education-item clearfix">
+            <div class="degree">Bachelor of Science in Computer Science</div>
+            <div class="date">2015 - 2019</div>
+            <div class="school">University of California, Berkeley</div>
+            <div>GPA: 3.8/4.0</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        
+        <div class="project">
+            <div class="job-title">TaskMaster - Project Management Tool</div>
+            <ul>
+                <li>Full-stack web application with user authentication and real-time updates</li>
+                <li>Built with React, Node.js, Express, MongoDB, and Socket.io</li>
+                <li>Implemented drag-and-drop Kanban board interface</li>
+                <li>URL: github.com/johndoe/taskmaster</li>
+            </ul>
+        </div>
+
+        <div class="project">
+            <div class="job-title">Weather API Service</div>
+            <ul>
+                <li>RESTful API service providing weather data aggregation</li>
+                <li>Built with Node.js, Express, and PostgreSQL</li>
+                <li>Implemented caching with Redis for improved performance</li>
+                <li>URL: github.com/johndoe/weather-api</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Certifications</h2>
+        <ul>
+            <li><strong>AWS Certified Solutions Architect</strong> - Amazon Web Services (2023)</li>
+            <li><strong>Certified Kubernetes Administrator</strong> - Cloud Native Computing Foundation (2022)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <div class="skills">
+            <span class="skill">English (Native)</span>
+            <span class="skill">Spanish (Conversational)</span>
+            <span class="skill">French (Basic)</span>
+        </div>
+    </div>
+</body>
+</html>
